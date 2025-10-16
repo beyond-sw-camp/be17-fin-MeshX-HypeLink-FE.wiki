@@ -1,1 +1,1 @@
-Welcome to the be17-fin-MeshX-HypeLink-FE wiki!
+[시스템 아키텍쳐](https://github.com/beyond-sw-camp/be17-fin-MeshX-HypeLink-FE/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90)
